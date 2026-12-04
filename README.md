@@ -41,7 +41,7 @@ mcp-grafana --help       # the MCP server
 
 - `charly.yml` — the `grafana-tools:` candy entity: the pinned
   `MCP_GRAFANA_VERSION` var, the per-binary install steps, and the `check:` steps.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
